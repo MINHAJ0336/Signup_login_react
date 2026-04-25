@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Login from "./pages/Login";
-import Signup from "./pages/Signup";
-import Item from "./pages/Item";
 import ItemDetail from "./pages/ItemDetail";
+import Signup from "./pages/Signup.jsx";
+import Item from "./pages/Item.jsx";
 
 export default function App() {
   return (
