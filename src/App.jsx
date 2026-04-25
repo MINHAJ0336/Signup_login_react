@@ -9,9 +9,9 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Login />} />
-        <Route path="/signup" element={<Signup />} />
-        <Route path="/item" element={<Item />} />
-        <Route path="/item/:id" element={<ItemDetail />} />
+        <Route path="/Signup" element={<Signup />} />
+        <Route path="/Item" element={<Item />} />
+        <Route path="/Item/:id" element={<ItemDetail />} />
       </Routes>
     </BrowserRouter>
   );
