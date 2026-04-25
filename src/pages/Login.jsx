@@ -15,7 +15,7 @@ export default function Login() {
     const user = JSON.parse(localStorage.getItem("user"));
 
     if (user && email === user.email && password === user.password) {
-      navigate("/item");
+      navigate("/Item");
     } else {
       alert("Invalid login");
     }
@@ -32,7 +32,7 @@ export default function Login() {
 
           <Button fullWidth variant="contained" sx={{mt:3}} onClick={handleLogin}>Login</Button>
 
-          <Typography sx={{mt:2,cursor:"pointer"}} onClick={()=>navigate("/signup")}>
+          <Typography sx={{mt:2,cursor:"pointer"}} onClick={()=>navigate("/Signup")}>
             Go to Signup
           </Typography>
         </Paper>
